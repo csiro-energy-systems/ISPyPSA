@@ -14,10 +14,8 @@ def test_hydrogen_limits_cap_imports_and_not_exports(
 
     Link costs pull each zone's link as far into the zone as it can go in the first
     snapshot, and as far out in the second. The sub-regional links carry a steady
-    100 MW north, which lets N9a import another 100 MW and Q7 another 50 MW.
-
-    Q4 has no limit: AEMO's PLEXOS model and network options report disagree on the
-    sign of its CQ-NQ term.
+    100 MW north, which lets N9a import another 100 MW, Q4 another 80 MW and Q7 another
+    50 MW.
     """
     zone_links = csv_str_to_df("""
         isp_name,  name,               bus0,  bus1,  p_nom,  p_min_pu
@@ -63,7 +61,7 @@ def test_hydrogen_limits_cap_imports_and_not_exports(
         link,               importing,  exporting
         N9a-CNSW_existing,  -1120.0,    3000.0
         Q1-NQ_existing,     -490.0,     3000.0
-        Q4-CQ_existing,     -3000.0,    3000.0
+        Q4-CQ_existing,     -1040.0,    3000.0
         Q7-SQ_existing,     -1100.0,    3000.0
     """)
     pd.testing.assert_frame_equal(result, expected, check_names=False)

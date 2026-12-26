@@ -7,5 +7,5 @@
   from the workbook sheet "Build limits - REZs". The right-hand side is the summer-typical limit, or the import limit for
   the hydrogen import constraints. Those cap flow into a zone, so their terms are negative: a link's flow is positive from
   the zone to its sub-region. Constraints whose terms do not map to model components (HCC1, MN2, NW1, SNW1, the
-  WV1/WV2 WRL variants, SQ1 after Borumba) are left out. So is Q4_Hydrogen, because AEMO's 2026 ISP PLEXOS model and 2025
-  Electricity Network Options Report give its CQ-NQ term opposite signs.
+  WV1/WV2 WRL variants, SQ1 after Borumba) are left out. Q4_Hydrogen follows AEMO's 2026 ISP PLEXOS model; the 2025
+  Electricity Network Options Report gives its CQ-NQ term the opposite sign.
