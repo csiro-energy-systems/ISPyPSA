@@ -111,13 +111,11 @@ SWQLD1,generator_output,Millmerran,1.0
 SWQLD1,link_flow,Q8b-SQ,1.0
 SWQLD1,link_flow,NNSW-SQ,0.84
 SWQLD1,link_flow,SQ-CQ,-0.11
-N9a_Hydrogen,link_flow,N9a-CNSW,1.0
-N9a_Hydrogen,link_flow,NNSW-SQ,1.0
-Q7_Hydrogen,link_flow,Q7-SQ,1.0
-Q7_Hydrogen,link_flow,SQ-CQ,0.5
-Q1_Hydrogen,link_flow,Q1-NQ,1.0
-Q4_Hydrogen,link_flow,Q4-CQ,1.0
-Q4_Hydrogen,link_flow,CQ-NQ,0.8
+N9a_Hydrogen,link_flow,N9a-CNSW,-1.0
+N9a_Hydrogen,link_flow,NNSW-SQ,-1.0
+Q7_Hydrogen,link_flow,Q7-SQ,-1.0
+Q7_Hydrogen,link_flow,SQ-CQ,-0.5
+Q1_Hydrogen,link_flow,Q1-NQ,-1.0
 WNV1,link_flow,WNV-SNSW,-0.81
 WNV1,generator_output,Murray 1,0.73
 WNV1,generator_output,Murray 2,0.73
